@@ -164,14 +164,21 @@ export default function App() {
                   PAID SURVEY ACADEMY • WITH SURPLUS OBEM
                 </p>
 
-                <h1 className="mt-5 text-3xl font-extrabold leading-[1.13] tracking-tight text-white sm:text-5xl">
-                  WHAT IF YOU COULD GET PAID FOR ANSWERING{" "}
-                  <span className="text-[#FB923C]">SIMPLE QUESTIONS ONLINE?</span>
+                <h1 className="mt-5 text-3xl font-extrabold leading-[1.15] tracking-tight text-white sm:text-4xl lg:text-[2.65rem]">
+                  You&apos;ve Tried Making Money Online.{" "}
+                  <span className="text-[#FB923C]">
+                    But Have You Found Anything That Actually Works for You?
+                  </span>
                 </h1>
 
-                <p className="mt-5 text-lg font-medium leading-relaxed text-slate-100 sm:text-xl">
-                  Learn how to find legitimate international paid survey websites, qualify for
-                  available surveys and earn rewards for sharing your opinions.
+                <p className="mt-5 text-base font-medium leading-relaxed text-slate-200 sm:text-lg">
+                  You&apos;ve searched, registered, watched tutorials and maybe even tried a few
+                  survey websites. But between unsupported countries, disqualified surveys and
+                  confusing withdrawal requirements, you&apos;re still trying to figure it all out.
+                </p>
+
+                <p className="mt-4 text-lg font-semibold leading-relaxed text-white sm:text-xl">
+                  Learn how legitimate international paid surveys work with Paid Survey Academy.
                 </p>
 
                 <ul className="mt-6 grid gap-3 sm:grid-cols-3">
@@ -189,10 +196,6 @@ export default function App() {
                     </li>
                   ))}
                 </ul>
-
-                <p className="mt-5 text-base leading-relaxed text-slate-300">
-                  Just practical training to help you understand how paid online surveys work.
-                </p>
 
                 <div className="mt-8">
                   <CtaButton label="LEARN HOW TO GET STARTED" sectionId="hero" />
