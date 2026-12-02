@@ -18,8 +18,11 @@ export function InstructorSection() {
                 <img
                   src={INSTRUCTOR_MEDIA.profileImageUrl}
                   alt={INSTRUCTOR_MEDIA.photoAlt}
-                  className="aspect-[4/4.4] w-full object-cover object-top"
+                  width={869}
+                  height={1024}
+                  className="aspect-[869/1024] w-full object-cover object-top"
                   loading="lazy"
+                  decoding="async"
                 />
               ) : (
                 <div className="flex aspect-[4/4.1] flex-col items-center justify-center bg-gradient-to-br from-[#0B1F3A] to-[#163761] p-8 text-center">

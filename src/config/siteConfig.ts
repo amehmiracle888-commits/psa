@@ -32,8 +32,8 @@ export interface InstructorMediaConfig {
 }
 
 export const INSTRUCTOR_MEDIA: InstructorMediaConfig = {
-  heroImageUrl: "",
-  profileImageUrl: "",
+  heroImageUrl: "/images/surplus-obem.jpg",
+  profileImageUrl: "/images/surplus-obem.jpg",
   introVideoUrl: "",
   photoAlt: "Surplus Obem — Founder and Instructor of Paid Survey Academy",
 };

@@ -35,8 +35,12 @@ export function HeroComposition() {
             <img
               src={INSTRUCTOR_MEDIA.heroImageUrl}
               alt={INSTRUCTOR_MEDIA.photoAlt}
-              className="aspect-[4/4.2] w-full object-cover object-top"
+              width={869}
+              height={1024}
+              className="aspect-[869/1024] w-full object-cover object-top"
               loading="eager"
+              decoding="async"
+              fetchPriority="high"
             />
           ) : (
             <div className="flex aspect-[4/3.8] flex-col items-center justify-center p-7 text-center">
