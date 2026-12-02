@@ -1,6 +1,5 @@
 import { useEffect } from "react";
 import {
-  AlertCircle,
   BookOpen,
   CheckCircle2,
   Clock,
@@ -25,87 +24,80 @@ import { captureSessionAttribution } from "./lib/utm";
 
 const CURRICULUM_MODULES = [
   {
-    num: "1",
-    title: "How Paid Surveys Actually Work",
-    desc: "Why foreign brands pay research companies for everyday consumer opinions—and how you fit in.",
+    num: "01",
+    title: "Understanding Paid Surveys",
+    desc: "Learn what paid surveys are, why companies conduct them and how participants receive rewards.",
   },
   {
-    num: "2",
-    title: "Finding Legitimate Platforms",
-    desc: "How to spot real survey websites that accept Nigerians and skip the ones wasting your time.",
+    num: "02",
+    title: "Finding Legitimate Survey Websites",
+    desc: "Discover how to identify genuine survey platforms and check whether they accept participants from your country.",
   },
   {
-    num: "3",
-    title: "Proper Account Setup",
-    desc: "How to register correctly from Nigeria and fill out your profile the right way from day one.",
+    num: "03",
+    title: "Creating Your Accounts",
+    desc: "Learn how to register, complete your profiles and set up your accounts properly.",
   },
   {
-    num: "4",
+    num: "04",
     title: "Qualifying for More Surveys",
-    desc: "Understanding screening questions and why some surveys open up while others screen you out.",
+    desc: "Understand how survey screening works, why you sometimes get disqualified and how to avoid common mistakes.",
   },
   {
-    num: "5",
-    title: "Answering Surveys Properly",
-    desc: "Simple habits that keep your account in good standing and prevent unnecessary bans.",
+    num: "05",
+    title: "Completing Surveys Correctly",
+    desc: "Learn how to participate honestly, follow survey instructions and maintain good account standing.",
   },
   {
-    num: "6",
-    title: "Getting Paid & Withdrawing",
-    desc: "How cash payouts, redeemable rewards, and withdrawal methods work so you withdraw by yourself.",
+    num: "06",
+    title: "Understanding Payments and Withdrawals",
+    desc: "Learn about points, cash rewards, redemption requirements and the available withdrawal options on different platforms.",
   },
   {
-    num: "7",
-    title: "Avoiding Online Scams",
-    desc: "How to spot fake sites, protect your personal details, and avoid empty get-rich-quick traps.",
+    num: "07",
+    title: "Avoiding Scams and Account Problems",
+    desc: "Understand warning signs, protect your information and avoid practices that can get your accounts suspended.",
   },
 ];
 
 const FAQ_ITEMS: FaqEntry[] = [
   {
     question: "Do I need previous experience?",
-    answer:
-      "No. The class is made for complete beginners. You don't need any experience with online surveys to understand and follow every step.",
+    answer: "No. The training is designed for beginners.",
   },
   {
-    question: "Can I really do this from Nigeria?",
+    question: "Can I participate from my country?",
     answer:
-      "Yes. Several international survey platforms accept Nigerians as long as you register properly and meet their requirements. However, not every website accepts every country, and we show you how to focus on the ones that work.",
+      "Some international survey platforms accept participants from many countries. However, eligibility differs. The training helps you understand how to identify platforms that accept your location.",
   },
   {
     question: "Do I need a laptop?",
-    answer:
-      "No. Your smartphone, mobile data, and the right guidance are enough to learn and participate in surveys.",
+    answer: "No. Many survey platforms can be accessed using a smartphone.",
   },
   {
-    question: "Do I have to sell products or recruit people?",
+    question: "Will I qualify for every survey?",
     answer:
-      "Not at all. There is no selling, no looking for customers, no showing your face on camera, and no bringing five people before you earn.",
-  },
-  {
-    question: "Is this an investment scheme or get-rich-quick programme?",
-    answer:
-      "No. You are not investing money to double returns. Paid Survey Academy is a practical training class teaching you how legitimate market research works, step by step. We never promise overnight millions.",
+      "No. Survey companies have different screening requirements. You may qualify for some surveys and not others.",
   },
   {
     question: "How much can I earn?",
     answer:
-      "Earnings depend on the platform, available surveys, your profile eligibility, and the free time you put in. Think of it as learning a steady, honest side hustle to earn little by little—not overnight magic.",
+      "There is no guaranteed amount. Rewards depend on available surveys, your eligibility, country, platform and time spent participating.",
   },
   {
-    question: "Will I qualify for every single survey?",
+    question: "Are all survey websites legitimate?",
     answer:
-      "No. Survey companies look for specific people depending on the product or service being tested. You will qualify for some and be screened out of others, and the class shows you how to handle that properly.",
+      "No. That's why learning to distinguish genuine research platforms from suspicious websites is important.",
   },
   {
-    question: "How do I withdraw my earnings?",
+    question: "Do I have to recruit people?",
     answer:
-      "Inside Paid Survey Academy, you'll learn how cash payouts and redeemable rewards work on legitimate platforms so you can withdraw your rewards yourself right from your phone.",
+      "No. Paid Survey Academy teaches you about participating in market research surveys, not recruiting people to earn commissions.",
   },
   {
-    question: "How do I get into the class after paying?",
+    question: "How do I access the training?",
     answer:
-      "Once you complete registration through the official checkout button on this page, you'll receive immediate access details through Nestuge.",
+      "Purchase through our official Nestuge checkout page. Your course access will be provided through Nestuge according to its delivery arrangements.",
   },
 ];
 
@@ -118,7 +110,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-white pb-20 text-[#0B1F3A] md:pb-0">
-      {/* Compact Distraction-Free Mobile & Desktop Header */}
+      {/* Compact Distraction-Free Mobile & Desktop Top Bar */}
       <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0B1F3A]/95 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-2.5">
@@ -129,7 +121,7 @@ export default function App() {
               <p className="text-sm font-bold leading-tight text-white sm:text-base">
                 Paid Survey Academy
               </p>
-              <p className="text-[11px] text-slate-300">By Surplus Obem</p>
+              <p className="text-[11px] text-slate-300">With Surplus Obem</p>
             </div>
           </div>
 
@@ -137,12 +129,12 @@ export default function App() {
             href="#solution"
             className="hidden rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-200 transition hover:text-white sm:inline-block"
           >
-            What You&apos;ll Learn
+            What You Will Learn
           </a>
 
           <div className="hidden sm:block">
             <CtaButton
-              label="JOIN THE CLASS"
+              label="LEARN HOW TO GET STARTED"
               sectionId="header"
               size="md"
               fullWidthOnMobile={false}
@@ -153,7 +145,7 @@ export default function App() {
 
       <main>
         {/* ================================================================
-            SECTION 1: HERO – SOFT, CONVERSATIONAL HOOK
+            SECTION 1: HERO – THE BIG PROMISE
            ================================================================ */}
         <section
           id="hero-section"
@@ -169,32 +161,24 @@ export default function App() {
               <div className="lg:col-span-7">
                 <p className="inline-flex items-center gap-2 rounded-full border border-[#E85D04]/40 bg-[#E85D04]/15 px-3.5 py-1.5 text-xs font-bold uppercase tracking-widest text-[#FDBA74]">
                   <Sparkles className="h-3.5 w-3.5 text-[#FB923C]" />
-                  PAID SURVEY ACADEMY PRESENTS
+                  PAID SURVEY ACADEMY • WITH SURPLUS OBEM
                 </p>
 
-                <h1 className="mt-5 text-3xl font-extrabold leading-[1.14] tracking-tight text-white sm:text-5xl">
-                  THERE IS SOMETHING MANY NIGERIANS DON&apos;T KNOW...{" "}
-                  <span className="text-[#FB923C]">
-                    FOREIGN COMPANIES PAY FOR YOUR OPINION.
-                  </span>
+                <h1 className="mt-5 text-3xl font-extrabold leading-[1.13] tracking-tight text-white sm:text-5xl">
+                  WHAT IF YOU COULD GET PAID FOR ANSWERING{" "}
+                  <span className="text-[#FB923C]">SIMPLE QUESTIONS ONLINE?</span>
                 </h1>
 
                 <p className="mt-5 text-lg font-medium leading-relaxed text-slate-100 sm:text-xl">
-                  Yes! With just your phone, data, and access to these companies&apos; websites,
-                  everyday people can get paid for sharing what they think.
-                </p>
-
-                <p className="mt-4 text-base leading-relaxed text-slate-300">
-                  Imagine being asked what you think about a new product, your favourite brands, or
-                  the services you use—and you don&apos;t need to travel abroad or have an uncle in
-                  London to get started!
+                  Learn how to find legitimate international paid survey websites, qualify for
+                  available surveys and earn rewards for sharing your opinions.
                 </p>
 
                 <ul className="mt-6 grid gap-3 sm:grid-cols-3">
                   {[
-                    "Just your phone & data.",
-                    "No selling or recruiting.",
-                    "Learn step by step.",
+                    "No complicated business.",
+                    "No products to sell.",
+                    "No audience to build.",
                   ].map((highlight) => (
                     <li
                       key={highlight}
@@ -206,12 +190,12 @@ export default function App() {
                   ))}
                 </ul>
 
+                <p className="mt-5 text-base leading-relaxed text-slate-300">
+                  Just practical training to help you understand how paid online surveys work.
+                </p>
+
                 <div className="mt-8">
-                  <CtaButton label="REGISTER TO ACCESS THE CLASS" sectionId="hero" />
-                  <p className="mt-3 text-xs leading-relaxed text-slate-300 sm:text-sm">
-                    Simple, honest training. Learn at your own pace with zero overnight-millionaire
-                    hype.
-                  </p>
+                  <CtaButton label="LEARN HOW TO GET STARTED" sectionId="hero" />
                 </div>
               </div>
 
@@ -223,208 +207,328 @@ export default function App() {
         </section>
 
         {/* ================================================================
-            SECTION 2: HOW INTERNATIONAL SURVEYS WORK (SCRIPT PART 1)
+            SECTION 2: THE PROBLEM – YOU'VE BEEN LOOKING, BUT NOTHING SEEMS TO WORK
            ================================================================ */}
         <section className="bg-white py-16 sm:py-24">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 rounded-full bg-[#0B1F3A]/8 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0B1F3A]">
-              <Globe2 className="h-3.5 w-3.5 text-[#E85D04]" />
-              What Paid Surveys Are Really About
-            </div>
+            <span className="inline-block rounded-full bg-[#0B1F3A]/8 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0B1F3A]">
+              Sound Familiar?
+            </span>
             <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-[#0B1F3A] sm:text-4xl">
-              YOU DON&apos;T NEED TO TRAVEL ABROAD OR HAVE AN UNCLE IN LONDON TO GET STARTED!
+              YOU&apos;VE PROBABLY TRIED MAKING MONEY ONLINE. SO, HOW&apos;S THAT GOING?
             </h2>
 
-            <div className="mt-7 space-y-5 text-base leading-relaxed text-slate-700 sm:text-lg">
+            <div className="mt-7 space-y-4 text-base leading-relaxed text-slate-700 sm:text-lg">
+              <p className="font-semibold text-[#0B1F3A]">Let&apos;s be honest for a minute.</p>
+              <p>You&apos;ve probably searched Google for ways to make money online.</p>
+              <p>You&apos;ve watched YouTube videos promising different opportunities.</p>
               <p>
-                Imagine being asked what you think about a new product, your favourite brands, or
-                the services you already use.
+                You&apos;ve registered on websites because someone said they pay people for
+                completing surveys.
               </p>
+
+              <div className="grid gap-3 py-2 sm:grid-cols-2">
+                <div className="rounded-2xl border border-slate-200 bg-[#F6F8FB] p-5 text-sm leading-relaxed text-slate-700 sm:text-base">
+                  Maybe you&apos;ve even spent time answering questions, only to get a message
+                  saying you don&apos;t qualify.
+                </div>
+                <div className="rounded-2xl border border-slate-200 bg-[#F6F8FB] p-5 text-sm leading-relaxed text-slate-700 sm:text-base">
+                  Or worse, you finish setting up an account and discover that the website
+                  doesn&apos;t accept participants from your country.
+                </div>
+              </div>
+
+              <p className="font-semibold text-[#0B1F3A]">And then there&apos;s the other problem.</p>
+              <p>
+                You find a website that looks promising, but you have no idea whether it&apos;s
+                legitimate, how much it pays, or whether you&apos;ll ever be able to withdraw your
+                rewards.
+              </p>
+              <p>Sound familiar?</p>
+              <p>
+                You&apos;re not necessarily doing anything wrong. You may simply be approaching the
+                wrong platforms or misunderstanding how the survey industry works.
+              </p>
+
+              <div className="rounded-2xl border-l-4 border-[#E85D04] bg-[#F6F8FB] p-5">
+                <p className="font-bold text-[#0B1F3A]">
+                  The truth is that not every survey website accepts every country, not every
+                  participant qualifies for every survey, and not every website deserves your time.
+                </p>
+              </div>
+
               <p className="font-semibold text-[#0B1F3A]">
-                That&apos;s what paid online surveys are about!
-              </p>
-              <p>
-                Businesses need real people&apos;s opinions before making important decisions, and
-                they pay market research companies to collect those opinions.
-              </p>
-              <p className="rounded-2xl border-l-4 border-[#E85D04] bg-[#F6F8FB] p-5 font-semibold text-[#0B1F3A]">
-                Now, here&apos;s where it gets interesting: I&apos;m going to teach you how to
-                access these international survey platforms where they are eligible.
-              </p>
-              <p>
-                You simply need to understand how these platforms work, register correctly, and find
-                surveys you&apos;re eligible for—without leaving Nigeria.
-              </p>
-              <p>
-                So, if you&apos;ve been looking for a side hustle you can depend on, learning paid
-                surveys might just be for you. And that&apos;s exactly what we teach at{" "}
-                <strong className="text-[#0B1F3A]">Paid Survey Academy</strong>!
+                That&apos;s why knowing what you&apos;re doing matters.
               </p>
             </div>
 
             <div className="mt-9">
-              <CtaButton label="REGISTER FOR THE CLASS UPDATE" sectionId="uncle-in-london" />
+              <CtaButton label="SHOW ME A BETTER WAY" sectionId="the-problem" />
             </div>
           </div>
         </section>
 
         {/* ================================================================
-            SECTION 3: NO SELLING, NO RECRUITING (SCRIPT PART 2)
+            SECTION 3: THE HIDDEN OPPORTUNITY
            ================================================================ */}
         <section className="bg-[#F6F8FB] py-16 sm:py-24">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
             <span className="inline-block rounded-full bg-[#E85D04]/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#C2410C]">
-              Zero Stress Model
+              How It Works
             </span>
             <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-[#0B1F3A] sm:text-4xl">
-              YOU DON&apos;T HAVE TO SELL ANYTHING!
+              DID YOU KNOW THAT COMPANIES PAY PEOPLE TO SHARE THEIR OPINIONS?
             </h2>
 
             <div className="mt-7 space-y-5 text-base leading-relaxed text-slate-700 sm:text-lg">
-              <p>
-                Have you ever thought about making extra money online without selling products,
-                looking for customers, recruiting people, or putting your face out there?
-              </p>
-              <p className="font-semibold text-[#0B1F3A]">
-                Well, there&apos;s something you should know about: paid online surveys!
-              </p>
-              <p>
-                Some international companies pay people to share their opinions about products,
-                services, adverts, and everyday things. Some platforms pay cash, while others give
-                rewards you can redeem.
-              </p>
+              <p className="font-semibold text-[#0B1F3A]">Here&apos;s something interesting.</p>
 
               <div className="grid gap-3 sm:grid-cols-3">
                 {[
-                  "No selling products to friends or strangers.",
-                  "No begging people to join a referral link.",
-                  "No putting your face on camera if you don't want to.",
+                  "Before companies introduce new products, they want to know what potential customers think.",
+                  "Before changing a product, they want feedback.",
+                  "Before launching an advertisement, they want to understand how people respond to it.",
                 ].map((point) => (
                   <div
                     key={point}
-                    className="rounded-2xl border border-slate-200 bg-white p-5 text-sm font-semibold leading-relaxed text-[#0B1F3A] shadow-xs"
+                    className="rounded-2xl border border-slate-200 bg-white p-5 text-sm font-medium leading-relaxed text-[#0B1F3A] shadow-xs"
                   >
                     {point}
                   </div>
                 ))}
               </div>
 
+              <p>So, how do they collect these opinions?</p>
+              <p className="text-xl font-bold text-[#0B1F3A]">Market research.</p>
               <p>
-                The interesting part is that Nigerians can also participate on some of these
-                platforms, as long as they meet the requirements. You don&apos;t need much to get
-                started—just your phone, internet connection, and the right information.
+                Companies work with research agencies and survey platforms to ask people questions
+                about products, services, shopping habits, entertainment, technology and everyday
+                life.
               </p>
+              <p>People who meet the research requirements can participate and receive rewards.</p>
+              <p className="font-semibold text-[#0B1F3A]">That&apos;s what paid online surveys are about.</p>
+
+              <div className="grid gap-3 sm:grid-cols-3">
+                {[
+                  "You're not selling anything.",
+                  "You're not recruiting anybody.",
+                  "You're simply participating in market research and sharing your opinions when you qualify.",
+                ].map((fact) => (
+                  <div
+                    key={fact}
+                    className="flex items-start gap-2.5 rounded-2xl border border-slate-200 bg-white p-4 text-sm font-semibold text-[#0B1F3A]"
+                  >
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#E85D04]" />
+                    <span>{fact}</span>
+                  </div>
+                ))}
+              </div>
+
               <p className="font-semibold text-[#0B1F3A]">
-                And no, I&apos;m not saying you&apos;ll become a millionaire overnight.
-              </p>
-              <p>
-                But if you want to learn another real way to explore making money online, this is
-                worth knowing. At <strong className="text-[#0B1F3A]">Paid Survey Academy</strong>,
-                I&apos;ll show you step by step how it works so you can build extra income little by
-                little.
+                And yes, there are legitimate international survey platforms that accept
+                participants from different countries.
               </p>
             </div>
 
             <div className="mt-9">
               <CtaButton
-                label="REGISTER BEFORE CLASS FILLS UP"
-                sectionId="no-selling"
+                label="I WANT TO LEARN ABOUT THESE PLATFORMS"
+                sectionId="hidden-opportunity"
               />
             </div>
           </div>
         </section>
 
         {/* ================================================================
-            SECTION 4: HONESTY & AVOIDING FAKE PLATFORMS (SCRIPT PART 3)
+            SECTION 4: THE INTERNATIONAL OPPORTUNITY
            ================================================================ */}
-        <section className="bg-[#0B1F3A] py-16 text-white sm:py-24">
+        <section className="bg-white py-16 sm:py-24">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#E85D04]/40 bg-[#E85D04]/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#FDBA74]">
-              <ShieldAlert className="h-3.5 w-3.5 text-[#FB923C]" />
-              Real Talk — No Hype
+            <div className="inline-flex items-center gap-2 rounded-full bg-[#0B1F3A]/8 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0B1F3A]">
+              <Globe2 className="h-3.5 w-3.5 text-[#E85D04]" />
+              Location &amp; Eligibility
             </div>
-            <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
-              I KNOW WHAT YOU&apos;RE THINKING... &ldquo;HOPE THIS ONE IS NOT ANOTHER FAKE
-              ONE?&rdquo;
+            <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-[#0B1F3A] sm:text-4xl">
+              YOU DON&apos;T NECESSARILY HAVE TO LIVE IN EUROPE TO PARTICIPATE IN INTERNATIONAL
+              SURVEYS.
             </h2>
 
-            <div className="mt-7 space-y-5 text-base leading-relaxed text-slate-200 sm:text-lg">
-              <p className="font-semibold text-white">
-                And honestly, I understand. We&apos;ve seen enough fake platforms and unrealistic
-                promises online.
-              </p>
+            <div className="mt-7 space-y-5 text-base leading-relaxed text-slate-700 sm:text-lg">
               <p>
-                But here&apos;s the thing: <strong className="text-[#FDBA74]">paid surveys are real.</strong>{" "}
-                Companies need honest feedback about their products and services, and they pay
-                research platforms to collect those opinions.
+                Perhaps you&apos;ve heard of companies in the UK, Germany, France and other European
+                countries conducting paid market research.
+              </p>
+              <p>You might assume these opportunities are only available to people who live there.</p>
+              <p className="font-semibold text-[#0B1F3A]">That&apos;s not always the case.</p>
+              <p>Some international survey platforms accept participants from other countries.</p>
+              <p className="font-semibold text-[#0B1F3A]">
+                The important thing is knowing which ones accept your location.
               </p>
 
-              <div className="grid gap-3 rounded-2xl border border-white/15 bg-white/5 p-6">
-                {[
-                  "You are NOT investing money to earn fake returns.",
-                  "You do NOT need to recruit five people before you can participate.",
-                  "You learn how to spot genuine platforms and avoid time-wasting sites.",
-                ].map((truth) => (
-                  <p key={truth} className="flex items-start gap-2.5 text-sm font-medium text-white sm:text-base">
-                    <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#FB923C]" />
-                    <span>{truth}</span>
-                  </p>
-                ))}
+              <div className="rounded-2xl border border-slate-200 bg-[#F6F8FB] p-6 space-y-3">
+                <p className="text-sm leading-relaxed text-slate-700 sm:text-base">
+                  For example, a platform available to someone in the UK might not accept someone in
+                  Nigeria. Another platform might accept both.
+                </p>
+                <p className="text-sm leading-relaxed text-slate-700 sm:text-base">
+                  Even within the same platform, available surveys can differ depending on your
+                  country, age, interests and other demographic requirements.
+                </p>
               </div>
 
-              <p>
-                There are so many survey websites out there, and not all of them are genuine. Some
-                are unreliable, and not all of them accept every country. That&apos;s why you need
-                to know which platforms are legitimate, how to register properly, and how to avoid
-                wasting your time.
-              </p>
-              <p className="font-semibold text-white">
-                Start with the right information inside Paid Survey Academy. I&apos;ll show you how
-                to get set up properly from Nigeria, take eligible surveys, and withdraw your
-                rewards by yourself using just your phone and data.
+              <p>This is why randomly registering on every survey website isn&apos;t a good strategy.</p>
+
+              <ul className="space-y-2.5">
+                {[
+                  "You need to know where to look.",
+                  "You need to understand eligibility.",
+                  "And you need to know how the different platforms work before investing your time.",
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-2.5 font-medium text-[#0B1F3A]">
+                    <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#E85D04]" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <p className="font-semibold text-[#0B1F3A]">
+                That&apos;s what we teach at Paid Survey Academy.
               </p>
             </div>
 
             <div className="mt-9">
-              <CtaButton label="SEE YOU IN CLASS — JOIN NOW" sectionId="real-talk" />
+              <CtaButton
+                label="HELP ME FIND THE RIGHT PLATFORMS"
+                sectionId="international-opportunity"
+              />
             </div>
           </div>
         </section>
 
         {/* ================================================================
-            SECTION 5: MAKE YOUR FREE TIME COUNT (SCRIPT PART 4)
+            SECTION 5: THE TRUST ISSUE
+           ================================================================ */}
+        <section className="bg-[#0B1F3A] py-16 text-white sm:py-24">
+          <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#E85D04]/40 bg-[#E85D04]/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#FDBA74]">
+              <ShieldAlert className="h-3.5 w-3.5 text-[#FB923C]" />
+              Honest Reality
+            </div>
+            <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
+              AND BEFORE YOU ASK... NO, THIS ISN&apos;T ANOTHER GET-RICH-QUICK SCHEME.
+            </h2>
+
+            <div className="mt-7 space-y-4 text-base leading-relaxed text-slate-200 sm:text-lg">
+              <p className="font-semibold text-white">We understand.</p>
+              <p>
+                You&apos;ve probably seen enough online money-making promises to become suspicious
+                of almost everything.
+              </p>
+
+              <div className="grid gap-3 py-2 sm:grid-cols-3">
+                {[
+                  "Someone promises you $100 daily.",
+                  "Another person shows you a screenshot of a huge withdrawal.",
+                  "Someone else tells you to pay money before you can start earning.",
+                ].map((hype) => (
+                  <div
+                    key={hype}
+                    className="rounded-2xl border border-white/10 bg-white/5 p-4 text-sm text-slate-200"
+                  >
+                    {hype}
+                  </div>
+                ))}
+              </div>
+
+              <p>And somehow, everybody seems to have discovered a secret nobody else knows.</p>
+              <p className="font-semibold text-[#FDBA74]">Let&apos;s make something clear.</p>
+              <p>
+                Paid online surveys are a genuine market research activity. But that doesn&apos;t
+                mean every website advertising paid surveys is legitimate.
+              </p>
+
+              <div className="space-y-2 rounded-2xl border border-white/15 bg-white/5 p-5 text-sm sm:text-base">
+                <p>Some platforms are genuine. Some are not.</p>
+                <p>Some offer cash payments. Others offer points or gift cards.</p>
+                <p>Some accept your country. Others don&apos;t.</p>
+                <p>And even on legitimate platforms, you won&apos;t qualify for every survey.</p>
+              </div>
+
+              <p>
+                At Paid Survey Academy, we don&apos;t teach you to believe every promise you see
+                online.
+              </p>
+              <p>
+                We teach you how the system works, how to identify legitimate opportunities and how
+                to avoid common mistakes.
+              </p>
+
+              <div className="flex items-start gap-3 rounded-2xl border border-[#E85D04]/40 bg-[#E85D04]/10 p-5 text-sm font-semibold text-white sm:text-base">
+                <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#FB923C]" />
+                <span>
+                  No fake earnings screenshots. No guaranteed income claims. No pretending that
+                  every survey is available to everybody. Just practical knowledge.
+                </span>
+              </div>
+            </div>
+
+            <div className="mt-9">
+              <CtaButton label="I'D RATHER LEARN THE RIGHT WAY" sectionId="trust-issue" />
+            </div>
+          </div>
+        </section>
+
+        {/* ================================================================
+            SECTION 6: THE TIME AND CONVENIENCE ANGLE
            ================================================================ */}
         <section className="bg-white py-16 sm:py-24">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
             <div className="inline-flex items-center gap-2 rounded-full bg-[#0B1F3A]/8 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0B1F3A]">
               <Clock className="h-3.5 w-3.5 text-[#E85D04]" />
-              Use Your Phone Time Smarter
+              Flexible Learning
             </div>
             <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-[#0B1F3A] sm:text-4xl">
-              MAKE YOUR FREE TIME COUNT!
+              YOU ALREADY HAVE A SMARTPHONE. YOU ALREADY USE THE INTERNET. WHY NOT LEARN SOMETHING
+              NEW?
             </h2>
 
             <div className="mt-7 space-y-5 text-base leading-relaxed text-slate-700 sm:text-lg">
-              <p>Think about how many hours you&apos;ve spent on your phone just today.</p>
               <p className="font-semibold text-[#0B1F3A]">
-                TikTok, Instagram, WhatsApp, videos... Before you know it, two hours have gone, just
-                like that!
+                Think about how much time you spend on your phone.
               </p>
-              <p>
-                What if I told you that you could put a little bit of that time into learning how to
-                answer surveys and share feedback for companies abroad?
+
+              <div className="flex flex-wrap gap-2.5">
+                {[
+                  "Scrolling through social media.",
+                  "Watching videos.",
+                  "Reading posts.",
+                  "Chatting with friends.",
+                ].map((habit) => (
+                  <span
+                    key={habit}
+                    className="rounded-xl border border-slate-200 bg-[#F6F8FB] px-4 py-2 text-sm font-medium text-[#0B1F3A]"
+                  >
+                    {habit}
+                  </span>
+                ))}
+              </div>
+
+              <p>There&apos;s nothing wrong with enjoying your free time.</p>
+              <p className="font-semibold text-[#0B1F3A]">
+                But what if you could use some of that time to explore legitimate online survey
+                opportunities?
               </p>
+              <p>Many surveys can be completed using a smartphone.</p>
               <p>
-                There are international survey companies that pay participants to share opinions on
-                everyday things like food, fashion, technology, entertainment, and products you
-                already use.
+                You can check for available opportunities, participate when you&apos;re eligible and
+                complete surveys at your convenience.
               </p>
 
               <div className="grid gap-3 sm:grid-cols-3">
                 {[
-                  "Do it right from your smartphone.",
-                  "No laptop or coding skill required.",
-                  "No years of prior experience needed.",
+                  "You don't need to be a programmer.",
+                  "You don't need to be an influencer.",
+                  "You don't need to own an expensive computer.",
                 ].map((line) => (
                   <div
                     key={line}
@@ -435,45 +539,51 @@ export default function App() {
                 ))}
               </div>
 
-              <p>
-                You just need to know where to register, how to qualify, and how to receive your
-                earnings. Instead of spending all your free time scrolling, why not put some of it to
-                good use?
-              </p>
-              <p className="text-xl font-bold text-[#0B1F3A]">
-                Join us at Paid Survey Academy—I can&apos;t wait to see you in class!
+              <p>You simply need to understand how to get started.</p>
+              <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
+                Of course, available surveys and rewards vary, and this isn&apos;t a replacement for
+                guaranteed employment. But it&apos;s another online opportunity worth understanding.
               </p>
             </div>
 
             <div className="mt-9">
-              <CtaButton
-                label="JOIN PAID SURVEY ACADEMY NOW"
-                sectionId="free-time"
-              />
+              <CtaButton label="I'M READY TO GET STARTED" sectionId="time-convenience" />
             </div>
           </div>
         </section>
 
         {/* ================================================================
-            SECTION 6: INTRODUCING THE SOLUTION (CURRICULUM)
+            SECTION 7: INTRODUCING PAID SURVEY ACADEMY
            ================================================================ */}
         <section id="solution" className="bg-[#F6F8FB] py-16 sm:py-24">
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center">
               <span className="inline-flex items-center gap-2 rounded-full bg-[#E85D04]/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#C2410C]">
                 <BookOpen className="h-3.5 w-3.5" />
-                Inside The Training
+                Meet Paid Survey Academy (PSA)
               </span>
-              <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-[#0B1F3A] sm:text-5xl">
-                MEET PAID SURVEY ACADEMY.
+              <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-[#0B1F3A] sm:text-4xl">
+                SO, INSTEAD OF FIGURING EVERYTHING OUT THE HARD WAY, WE&apos;VE PUT TOGETHER A
+                TRAINING THAT SHOWS YOU HOW IT WORKS.
               </h2>
-              <p className="mt-4 text-lg font-medium leading-relaxed text-slate-700 sm:text-xl">
-                Everything explained in plain, everyday English—broken down step by step so anyone
-                can follow along on their phone.
+              <p className="mt-5 text-base leading-relaxed text-slate-700 sm:text-lg">
+                Meet Paid Survey Academy (PSA). A beginner-friendly training programme created to
+                help you understand international paid surveys from registration to rewards.
+              </p>
+              <p className="mt-3 text-base leading-relaxed text-slate-700 sm:text-lg">
+                Rather than jumping between random videos, outdated tutorials and websites that may
+                not even accept your country, you get structured guidance in one place.
+              </p>
+              <p className="mt-3 text-base font-semibold text-[#0B1F3A] sm:text-lg">
+                Inside the academy, we take you through the process step by step.
               </p>
             </div>
 
-            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <h3 className="mt-12 text-center text-sm font-extrabold uppercase tracking-widest text-[#C2410C]">
+              WHAT YOU WILL LEARN
+            </h3>
+
+            <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {CURRICULUM_MODULES.map((mod) => (
                 <div
                   key={mod.num}
@@ -483,7 +593,7 @@ export default function App() {
                     <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[#0B1F3A] text-sm font-extrabold text-white">
                       {mod.num}
                     </span>
-                    <h3 className="mt-4 text-lg font-bold text-[#0B1F3A]">{mod.title}</h3>
+                    <h4 className="mt-4 text-lg font-bold text-[#0B1F3A]">{mod.title}</h4>
                     <p className="mt-2 text-sm leading-relaxed text-slate-600">{mod.desc}</p>
                   </div>
                 </div>
@@ -512,24 +622,14 @@ export default function App() {
               </div>
             )}
 
-            <div className="mx-auto mt-10 flex max-w-2xl items-start gap-3 rounded-2xl border border-amber-200 bg-amber-50/90 p-5 text-sm leading-relaxed text-slate-800">
-              <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-[#C2410C]" />
-              <p>
-                <strong>Honest Expectation:</strong> Not every international platform accepts
-                Nigeria, and survey availability varies by your profile. Paid Survey Academy teaches
-                you the honest, accurate way to explore eligible platforms without faking your
-                identity.
-              </p>
-            </div>
-
-            <div className="mt-9 flex justify-center">
-              <CtaButton label="GET ACCESS TO PAID SURVEY ACADEMY" sectionId="solution" />
+            <div className="mt-11 flex justify-center">
+              <CtaButton label="YES, I WANT ACCESS TO PSA" sectionId="solution" />
             </div>
           </div>
         </section>
 
         {/* ================================================================
-            SECTION 7: WHO IS THIS FOR?
+            SECTION 8: WHO IS THIS FOR?
            ================================================================ */}
         <section className="bg-white py-16 sm:py-24">
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
@@ -537,30 +637,20 @@ export default function App() {
               <div className="lg:col-span-7">
                 <div className="inline-flex items-center gap-2 rounded-full bg-[#0B1F3A]/8 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#0B1F3A]">
                   <Users className="h-3.5 w-3.5 text-[#E85D04]" />
-                  Who This Class Is For
+                  Who Is This For?
                 </div>
                 <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-[#0B1F3A] sm:text-4xl">
-                  YOU DON&apos;T NEED TO BE A TECH GURU TO START.
+                  YOU DON&apos;T NEED TO BE A TECH EXPERT TO LEARN THIS.
                 </h2>
                 <p className="mt-4 text-base leading-relaxed text-slate-700 sm:text-lg">
-                  Whether you&apos;re trying online surveys for the very first time or you&apos;ve
-                  tried randomly before and kept getting screened out, this training was built for
-                  you:
+                  Paid Survey Academy is designed for ordinary people who want to understand how
+                  international paid surveys work.
                 </p>
-                <ul className="mt-5 space-y-3">
-                  {[
-                    "Students looking for a flexible way to use their spare time.",
-                    "Graduates and job seekers exploring legitimate online opportunities.",
-                    "9–5 workers who want something quiet and stress-free after work.",
-                    "Stay-at-home parents with pockets of free time during the day.",
-                    "Anyone who wants to learn without selling products or recruiting people.",
-                  ].map((who) => (
-                    <li key={who} className="flex items-start gap-3 text-base text-slate-700">
-                      <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-[#E85D04]" />
-                      <span>{who}</span>
-                    </li>
-                  ))}
-                </ul>
+                <p className="mt-4 text-base leading-relaxed text-slate-700 sm:text-lg">
+                  Whether you&apos;re a student, graduate, employee, freelancer, stay-at-home
+                  parent or simply someone curious about online opportunities, you can start
+                  learning.
+                </p>
               </div>
 
               <div className="rounded-3xl border border-slate-200 bg-[#F6F8FB] p-7 shadow-sm lg:col-span-5">
@@ -569,24 +659,31 @@ export default function App() {
                   <div className="flex items-center gap-3 rounded-xl bg-white p-3.5 ring-1 ring-slate-200">
                     <Smartphone className="h-5 w-5 text-[#E85D04]" />
                     <span className="text-sm font-medium text-[#0B1F3A]">
-                      Your smartphone (or a laptop)
+                      A smartphone or computer.
                     </span>
                   </div>
                   <div className="flex items-center gap-3 rounded-xl bg-white p-3.5 ring-1 ring-slate-200">
                     <Laptop className="h-5 w-5 text-[#0B1F3A]" />
                     <span className="text-sm font-medium text-[#0B1F3A]">
-                      Your mobile data / internet connection
+                      An internet connection.
                     </span>
                   </div>
                   <div className="flex items-center gap-3 rounded-xl bg-white p-3.5 ring-1 ring-slate-200">
-                    <GraduationCap className="h-5 w-5 text-[#E85D04]" />
+                    <Clock className="h-5 w-5 text-[#E85D04]" />
+                    <span className="text-sm font-medium text-[#0B1F3A]">Some free time.</span>
+                  </div>
+                  <div className="flex items-center gap-3 rounded-xl bg-white p-3.5 ring-1 ring-slate-200">
+                    <GraduationCap className="h-5 w-5 text-[#0B1F3A]" />
                     <span className="text-sm font-medium text-[#0B1F3A]">
-                      Willingness to follow simple steps
+                      A willingness to learn.
                     </span>
                   </div>
                 </div>
+                <p className="mt-5 text-sm font-semibold text-[#0B1F3A]">
+                  No previous survey experience is required.
+                </p>
                 <div className="mt-6">
-                  <CtaButton label="I'M READY TO LEARN" sectionId="who-is-this-for" />
+                  <CtaButton label="LET ME GET STARTED" sectionId="who-is-this-for" />
                 </div>
               </div>
             </div>
@@ -594,17 +691,17 @@ export default function App() {
         </section>
 
         {/* ================================================================
-            SECTION 8: INSTRUCTOR INTRODUCTION
+            SECTION 9: MEET YOUR INSTRUCTOR
            ================================================================ */}
         <InstructorSection />
 
         {/* ================================================================
-            SECTION 9: STUDENT TESTIMONIALS & PROOF SCREENSHOTS SLOT
+            SECTION 10: STUDENT EXPERIENCES
            ================================================================ */}
         <TestimonialsSection />
 
         {/* ================================================================
-            SECTION 10: OBJECTION HANDLING / FAQ
+            SECTION 11: FREQUENTLY ASKED QUESTIONS
            ================================================================ */}
         <section className="bg-white py-16 sm:py-24">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
@@ -613,7 +710,7 @@ export default function App() {
                 Questions &amp; Answers
               </span>
               <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-[#0B1F3A] sm:text-4xl">
-                STILL HAVE A FEW QUESTIONS?
+                FREQUENTLY ASKED QUESTIONS
               </h2>
             </div>
 
@@ -624,7 +721,7 @@ export default function App() {
         </section>
 
         {/* ================================================================
-            SECTION 11: FINAL CONVERSION SECTION
+            SECTION 12: FINAL SALES CLOSE
            ================================================================ */}
         <section
           id="final-conversion"
@@ -637,50 +734,55 @@ export default function App() {
 
           <div className="relative mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
             <span className="inline-block rounded-full border border-[#E85D04]/40 bg-[#E85D04]/15 px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-[#FDBA74]">
-              Join The Class Today
+              PAID SURVEY ACADEMY
             </span>
 
             <h2 className="mt-5 text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">
-              STOP SCROLLING FOR HOURS WITHOUT RESULTS. LET&apos;S SHOW YOU HOW IT WORKS.
+              YOU&apos;VE PROBABLY SPENT ENOUGH TIME SEARCHING FOR WAYS TO EARN ONLINE. MAYBE
+              IT&apos;S TIME TO ACTUALLY LEARN ONE.
             </h2>
-
-            <div className="mt-7 space-y-4 text-base leading-relaxed text-slate-200 sm:text-lg">
-              <p>
-                Instead of guessing which websites work or wasting your data on random links, learn
-                the complete step-by-step process inside Paid Survey Academy.
-              </p>
-            </div>
 
             <div className="mt-8 grid gap-3 text-left sm:grid-cols-2">
               {[
-                "Know where legitimate platforms are.",
-                "Register properly from Nigeria.",
-                "Qualify and answer surveys right.",
-                "Withdraw your rewards yourself.",
-              ].map((step) => (
+                "You now understand what paid surveys are.",
+                "You know why international companies conduct them.",
+                "You know that legitimate opportunities exist, but also that not every platform accepts every country.",
+                "And you understand why knowing where to look and how to participate matters.",
+              ].map((summary) => (
                 <div
-                  key={step}
-                  className="flex items-center gap-2.5 rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-sm font-semibold text-white sm:text-base"
+                  key={summary}
+                  className="flex items-start gap-2.5 rounded-xl border border-white/15 bg-white/5 px-4 py-3.5 text-sm font-medium text-white"
                 >
-                  <CheckCircle2 className="h-5 w-5 shrink-0 text-[#FB923C]" />
-                  <span>{step}</span>
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#FB923C]" />
+                  <span>{summary}</span>
                 </div>
               ))}
             </div>
 
-            <p className="mt-7 text-base font-semibold text-[#FDBA74] sm:text-lg">
-              Click the button below—I can&apos;t wait to see you in class!
-            </p>
+            <div className="mt-7 space-y-3 text-base leading-relaxed text-slate-200 sm:text-lg">
+              <p className="font-semibold text-white">
+                The next step is learning how to navigate the process properly.
+              </p>
+              <p>That&apos;s what Paid Survey Academy is here for.</p>
+              <p>
+                Stop jumping from one random tutorial to another. Get structured training and
+                understand the process from beginning to end.
+              </p>
+            </div>
 
-            <div className="mt-7 flex justify-center">
+            <div className="mt-8 flex justify-center">
               <CtaButton
                 label="GET STARTED WITH PAID SURVEY ACADEMY"
                 sectionId="final-conversion"
               />
             </div>
 
-            <p className="mt-4 text-xs text-slate-300 sm:text-sm">
-              Beginner-friendly training. Phone &amp; data only. No guaranteed income claims.
+            <p className="mt-5 text-sm text-slate-300">
+              Learn at your own pace. Start with the basics. Explore opportunities that are
+              available to your location.
+            </p>
+            <p className="mt-3 text-xs font-bold tracking-widest text-[#FDBA74] uppercase">
+              PAID SURVEY ACADEMY — With Surplus Obem.
             </p>
           </div>
         </section>
@@ -689,14 +791,14 @@ export default function App() {
       <footer className="border-t border-white/10 bg-[#08172B] px-4 py-8 text-center text-xs text-slate-400">
         <div className="mx-auto max-w-5xl space-y-2">
           <p className="font-semibold text-slate-200">
-            &copy; {new Date().getFullYear()} Paid Survey Academy (PSA) • By Surplus Obem. All rights
-            reserved.
+            &copy; {new Date().getFullYear()} Paid Survey Academy (PSA) • With Surplus Obem. All
+            rights reserved.
           </p>
           <p className="mx-auto max-w-2xl leading-relaxed text-slate-400">
             Educational Disclaimer: Paid Survey Academy is an educational training programme.
-            Survey availability, platform acceptance, and rewards depend on individual eligibility,
-            location, and third-party research company requirements. No specific earnings are
-            guaranteed.
+            Survey availability, platform eligibility, and rewards depend on individual profile,
+            country/location, and third-party research company requirements. No specific earnings
+            are guaranteed.
           </p>
         </div>
       </footer>

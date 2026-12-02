@@ -47,7 +47,7 @@ export function StickyMobileCta({ heroElementId, finalSectionId }: StickyMobileC
   return (
     <div className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 px-4 py-3 shadow-[0_-8px_24px_rgba(11,31,58,0.1)] backdrop-blur-md md:hidden">
       <CtaButton
-        label="GET ACCESS TO PAID SURVEY ACADEMY"
+        label="YES, I WANT ACCESS TO PSA"
         sectionId="sticky-mobile"
         size="md"
         fullWidthOnMobile

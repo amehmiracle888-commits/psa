@@ -82,32 +82,32 @@ export function InstructorSection() {
           {/* Instructor Copy Column */}
           <div className="lg:col-span-7">
             <span className="inline-block rounded-full bg-[#E85D04]/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#C2410C]">
-              Meet The Instructor
+              Meet Your Instructor
             </span>
             <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-[#0B1F3A] sm:text-4xl">
-              LEARN WITH SURPLUS OBEM.
+              YOUR GUIDE THROUGH THE WORLD OF PAID SURVEYS.
             </h2>
-            <p className="mt-2 text-lg font-semibold text-slate-700">
-              Meet the person behind Paid Survey Academy.
-            </p>
 
             <div className="mt-6 space-y-4 text-base leading-relaxed text-slate-700 sm:text-lg">
+              <p className="font-bold text-[#0B1F3A]">Meet Surplus Obem.</p>
+              <p>The person behind Paid Survey Academy.</p>
               <p>
-                I&apos;m Surplus Obem, and I created Paid Survey Academy to make understanding
-                international paid survey opportunities easier for Nigerians.
+                The goal is simple: make international paid survey opportunities easier to
+                understand and navigate.
               </p>
-              <p>I believe useful knowledge should be practical, understandable and accessible.</p>
+              <p>No unnecessary big grammar. No complicated explanations.</p>
               <p>
-                My goal is to help people understand how the industry works, where to find
-                legitimate opportunities and how to approach the process correctly.
+                Just practical lessons, useful information and guidance to help you understand what
+                you&apos;re getting into.
               </p>
               <p className="font-semibold text-[#0B1F3A]">
-                No unnecessary big grammar. No unrealistic promises. Just practical learning.
+                And hopefully, you&apos;ll learn a thing or two without needing to watch 47
+                different YouTube videos. 😂
               </p>
             </div>
 
             <div className="mt-8">
-              <CtaButton label="LEARN FROM SURPLUS OBEM" sectionId="instructor" />
+              <CtaButton label="START LEARNING WITH SURPLUS OBEM" sectionId="instructor" />
             </div>
           </div>
         </div>

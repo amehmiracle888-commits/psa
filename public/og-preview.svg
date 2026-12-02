@@ -2,11 +2,11 @@
   <rect width="1200" height="630" fill="#0B1F3A" />
   <circle cx="1050" cy="110" r="240" fill="#E85D04" fill-opacity="0.14" />
   <circle cx="150" cy="540" r="210" fill="#2563EB" fill-opacity="0.12" />
-  <rect x="84" y="88" width="290" height="44" rx="22" fill="#E85D04" fill-opacity="0.18" stroke="#E85D04" stroke-opacity="0.5" />
+  <rect x="84" y="88" width="320" height="44" rx="22" fill="#E85D04" fill-opacity="0.18" stroke="#E85D04" stroke-opacity="0.5" />
   <text x="112" y="116" fill="#FDBA74" font-family="system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="1.5">PAID SURVEY ACADEMY</text>
-  <text x="84" y="235" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="56" font-weight="800">What If Your Opinion Could</text>
-  <text x="84" y="305" fill="#FB923C" font-family="system-ui, sans-serif" font-size="56" font-weight="800">Actually Earn You Money?</text>
-  <text x="84" y="385" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="26" font-weight="500">Practical international paid survey training for Nigerians — with Surplus Obem.</text>
+  <text x="84" y="235" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="52" font-weight="800">What If You Could Get Paid For</text>
+  <text x="84" y="305" fill="#FB923C" font-family="system-ui, sans-serif" font-size="52" font-weight="800">Answering Simple Questions Online?</text>
+  <text x="84" y="385" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="25" font-weight="500">Practical international paid survey training with Surplus Obem.</text>
   <rect x="84" y="455" width="380" height="68" rx="14" fill="#E85D04" />
-  <text x="122" y="497" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="700">I WANT TO START LEARNING</text>
+  <text x="122" y="497" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="700">LEARN HOW TO GET STARTED</text>
 </svg>

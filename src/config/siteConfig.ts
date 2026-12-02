@@ -6,7 +6,7 @@
  *   G. META_PIXEL_ID (read from VITE_META_PIXEL_ID environment variable)
  *   A. INSTRUCTOR_MEDIA.heroImageUrl & profileImageUrl (Surplus Obem's photos)
  *   B. INSTRUCTOR_MEDIA.introVideoUrl (Optional introduction video URL/embed)
- *   C & D. TESTIMONIALS (Text reviews, optional student photos, and screenshots)
+ *   C & D. TESTIMONIALS (Text reviews, screenshots, and video testimonials)
  *   E. COURSE_PREVIEW_IMAGES (Course curriculum screenshots / previews)
  */
 
@@ -55,7 +55,7 @@ export interface TestimonialItem {
   id: string;
   /** Real student name (or verified initials) supplied by you */
   studentName: string;
-  /** Optional city/state in Nigeria */
+  /** Optional country or city */
   location?: string;
   /** Optional student portrait URL */
   studentPhotoUrl?: string;
@@ -64,10 +64,12 @@ export interface TestimonialItem {
   /** Optional screenshot/evidence image URL */
   screenshotUrl?: string;
   screenshotAlt?: string;
+  /** Optional MP4 URL or YouTube/Vimeo embed URL for video testimonials */
+  videoUrl?: string;
 }
 
 /**
- * C & D. Student testimonials & evidence screenshots.
+ * C & D. Student testimonials, screenshots & video testimonials.
  * Keep empty until real student content is supplied. Unused cards remain hidden.
  * Supports 1 to 6+ testimonials cleanly.
  */
