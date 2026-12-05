@@ -53,11 +53,11 @@ export function TestimonialsSection() {
                     )}
 
                     {item.screenshotUrl && (
-                      <div className="overflow-hidden rounded-xl border border-slate-200 bg-slate-50">
+                      <div className="overflow-hidden rounded-xl border border-slate-200 bg-white p-2">
                         <img
                           src={item.screenshotUrl}
-                          alt={item.screenshotAlt || `Student screenshot from ${item.studentName}`}
-                          className="w-full object-cover"
+                          alt={item.screenshotAlt || `Verified screenshot — ${item.studentName}`}
+                          className="h-[390px] w-full rounded-lg bg-slate-50 object-contain"
                           loading="lazy"
                         />
                       </div>
@@ -79,8 +79,8 @@ export function TestimonialsSection() {
                         loading="lazy"
                       />
                     ) : (
-                      <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#0B1F3A] text-xs font-bold text-white">
-                        {item.studentName.slice(0, 2).toUpperCase()}
+                      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#0B1F3A] text-[#FB923C]">
+                        <ShieldCheck className="h-5 w-5" />
                       </div>
                     )}
                     <div>

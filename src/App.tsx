@@ -331,6 +331,37 @@ export default function App() {
                 And yes, there are legitimate international survey platforms that accept
                 participants from different countries.
               </p>
+
+              {COURSE_PREVIEW_IMAGES.length > 0 && (
+                <div className="pt-4">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#C2410C]">
+                    Real Platform Snapshots (Links Blurred For Member Privacy)
+                  </p>
+                  <div className="mt-3 grid gap-5 sm:grid-cols-3">
+                    {COURSE_PREVIEW_IMAGES.map((preview) => (
+                      <figure
+                        key={preview.id}
+                        className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
+                      >
+                        <div className="bg-slate-50 p-2">
+                          <img
+                            src={preview.imageUrl}
+                            alt={preview.title}
+                            className="h-[340px] w-full rounded-xl bg-white object-contain"
+                            loading="lazy"
+                          />
+                        </div>
+                        <figcaption className="border-t border-slate-100 p-4">
+                          <p className="text-sm font-bold text-[#0B1F3A]">{preview.title}</p>
+                          <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                            {preview.caption}
+                          </p>
+                        </figcaption>
+                      </figure>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
 
             <div className="mt-9">
@@ -602,28 +633,6 @@ export default function App() {
                 </div>
               ))}
             </div>
-
-            {COURSE_PREVIEW_IMAGES.length > 0 && (
-              <div className="mt-12 grid gap-6 md:grid-cols-2">
-                {COURSE_PREVIEW_IMAGES.map((preview) => (
-                  <figure
-                    key={preview.id}
-                    className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
-                  >
-                    <img
-                      src={preview.imageUrl}
-                      alt={preview.title}
-                      className="w-full object-cover"
-                      loading="lazy"
-                    />
-                    <figcaption className="p-4">
-                      <p className="text-sm font-bold text-[#0B1F3A]">{preview.title}</p>
-                      <p className="mt-1 text-xs text-slate-600">{preview.caption}</p>
-                    </figcaption>
-                  </figure>
-                ))}
-              </div>
-            )}
 
             <div className="mt-11 flex justify-center">
               <CtaButton label="YES, I WANT ACCESS TO PSA" sectionId="solution" />
