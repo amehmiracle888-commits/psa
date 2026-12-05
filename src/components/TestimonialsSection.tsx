@@ -57,7 +57,7 @@ export function TestimonialsSection() {
                         <img
                           src={item.screenshotUrl}
                           alt={item.screenshotAlt || `Verified screenshot — ${item.studentName}`}
-                          className="h-[390px] w-full rounded-lg bg-slate-50 object-contain"
+                          className="h-[460px] w-full rounded-lg bg-slate-50 object-contain"
                           loading="lazy"
                         />
                       </div>

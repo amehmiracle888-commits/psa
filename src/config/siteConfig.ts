@@ -46,24 +46,25 @@ export interface CoursePreviewImage {
 }
 
 /**
- * E. Platform workflow preview screenshots (links/domains blurred to protect training platforms).
+ * E. Featured platform payout & workflow screenshots (links/domains blurred).
+ * Ordered with the £20.44 GBP PayPal transfer first.
  */
 export const COURSE_PREVIEW_IMAGES: CoursePreviewImage[] = [
   {
-    id: "step-qualify",
-    title: "1. Qualify for Available Surveys",
-    caption: "Match with legitimate international market research questionnaires from your phone.",
-    imageUrl: "/images/proofs/survey-qualified.jpg",
+    id: "featured-paypal-gbp",
+    title: "£20.44 GBP PayPal Transfer",
+    caption: "Real international survey payout claimed directly to PayPal.",
+    imageUrl: "/images/proofs/payout-paypal-gbp.jpg",
   },
   {
-    id: "step-complete",
-    title: "2. Complete & Earn Rewards",
-    caption: "Completed surveys credit rewards directly to your platform balance (GBP / USD).",
-    imageUrl: "/images/proofs/survey-completed-gbp.jpg",
+    id: "featured-balance-gbp",
+    title: "£6.01 GBP Ready for Payout",
+    caption: "Verified survey balance qualified and ready to redeem.",
+    imageUrl: "/images/proofs/payout-balance-gbp.jpg",
   },
   {
-    id: "step-cashout",
-    title: "3. Redeem Through Flexible Options",
+    id: "featured-cashout-options",
+    title: "Flexible Global Cashout Options",
     caption: "Redeem eligible balances via PayPal, Virtual Visa cards, or gift cards.",
     imageUrl: "/images/proofs/cashout-options-usd.jpg",
   },
@@ -87,22 +88,36 @@ export interface TestimonialItem {
 }
 
 /**
- * C & D. Verified payout & reward proof screenshots (URLs/domains blurred).
+ * C & D. Student WhatsApp written reviews & verified payout proof screenshots (links/domains blurred).
  */
 export const TESTIMONIALS: TestimonialItem[] = [
   {
-    id: "proof-paypal-gbp",
-    studentName: "£20.44 GBP PayPal Transfer",
-    location: "Claimed International Survey Payout",
-    screenshotUrl: "/images/proofs/payout-paypal-gbp.jpg",
-    screenshotAlt: "PayPal transfer confirmation showing £20.44 GBP payout claimed from an international survey platform",
+    id: "wa-review-gbp20",
+    studentName: "First £20 PayPal Payout — Student Review",
+    location: "WhatsApp Review • Paid Survey Academy",
+    screenshotUrl: "/images/proofs/wa-review-gbp20.jpg",
+    screenshotAlt: "WhatsApp student testimonial celebrating their first £20 PayPal survey payout",
   },
   {
-    id: "proof-balance-gbp",
-    studentName: "£6.01 GBP Ready for Payout",
-    location: "823 Points • Qualified to Redeem",
-    screenshotUrl: "/images/proofs/payout-balance-gbp.jpg",
-    screenshotAlt: "Survey account payout dashboard showing £6.01 GBP cash balance qualified for payout",
+    id: "wa-review-gbp6",
+    studentName: "From Skeptical to £6.01 GBP Payout",
+    location: "WhatsApp Review • Paid Survey Academy",
+    screenshotUrl: "/images/proofs/wa-review-gbp6.jpg",
+    screenshotAlt: "WhatsApp student review sharing their £6.01 GBP balance and mentorship experience",
+  },
+  {
+    id: "wa-review-surplus",
+    studentName: "Consistent Online Survey Wins",
+    location: "WhatsApp Review • Coach Surplus Mentorship",
+    screenshotUrl: "/images/proofs/wa-review-surplus.jpg",
+    screenshotAlt: "WhatsApp student testimonial thanking Coach Surplus for mentorship and survey payouts",
+  },
+  {
+    id: "wa-review-day1",
+    studentName: "First-Day Progress — Student Review",
+    location: "WhatsApp Review • Paid Survey Academy",
+    screenshotUrl: "/images/proofs/wa-review-day1.jpg",
+    screenshotAlt: "WhatsApp student review sharing first-day survey earnings progress",
   },
   {
     id: "proof-rewards-usd",
@@ -112,24 +127,10 @@ export const TESTIMONIALS: TestimonialItem[] = [
     screenshotAlt: "Verified survey rewards dashboard showing $5.17 USD ready to redeem",
   },
   {
-    id: "proof-earning-usd",
-    studentName: "$5.20 USD Balance Built Step by Step",
-    location: "Real Survey Credit (+45¢ Added)",
-    screenshotUrl: "/images/proofs/survey-earning-usd.jpg",
-    screenshotAlt: "Survey completion screen showing $5.20 USD balance after earning 45 cents on a survey",
-  },
-  {
     id: "proof-email-usd",
     studentName: "$5.00 USD PayPal Payout Received",
     location: "Confirmed Reward Transfer Email",
     screenshotUrl: "/images/proofs/payout-email-usd.jpg",
     screenshotAlt: "PayPal email confirmation showing $5.00 USD reward payout received",
-  },
-  {
-    id: "proof-visa-points",
-    studentName: "1,286 Points Ready to Redeem",
-    location: "Instant Visa Gift Card Payout Eligible",
-    screenshotUrl: "/images/proofs/rewards-visa-points.jpg",
-    screenshotAlt: "Rewards screen showing 1,286 points ready to redeem for instant Visa gift card payout",
   },
 ];
