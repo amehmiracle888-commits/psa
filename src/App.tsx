@@ -335,7 +335,7 @@ export default function App() {
               {COURSE_PREVIEW_IMAGES.length > 0 && (
                 <div className="pt-4">
                   <p className="text-xs font-bold uppercase tracking-wider text-[#C2410C]">
-                    Real Platform Snapshots (Links Blurred For Member Privacy)
+                    Real Platform Snapshots
                   </p>
                   <div className="mt-3 grid gap-5 sm:grid-cols-3">
                     {COURSE_PREVIEW_IMAGES.map((preview) => (

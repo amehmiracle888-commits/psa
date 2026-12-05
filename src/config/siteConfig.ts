@@ -99,6 +99,13 @@ export const TESTIMONIALS: TestimonialItem[] = [
     screenshotAlt: "WhatsApp student testimonial celebrating their first £20 PayPal survey payout",
   },
   {
+    id: "wa-review-usd50",
+    studentName: "$50.00 USD Payout — Student Review",
+    location: "WhatsApp Review • Coach Surplus Mentorship",
+    screenshotUrl: "/images/proofs/wa-review-usd50.jpg",
+    screenshotAlt: "WhatsApp student testimonial celebrating a $50.00 USD payout after joining Coach Surplus",
+  },
+  {
     id: "wa-review-gbp6",
     studentName: "From Skeptical to £6.01 GBP Payout",
     location: "WhatsApp Review • Paid Survey Academy",
@@ -125,12 +132,5 @@ export const TESTIMONIALS: TestimonialItem[] = [
     location: "Account Verified • Ready to Cash Out",
     screenshotUrl: "/images/proofs/rewards-usd-verified.jpg",
     screenshotAlt: "Verified survey rewards dashboard showing $5.17 USD ready to redeem",
-  },
-  {
-    id: "proof-email-usd",
-    studentName: "$5.00 USD PayPal Payout Received",
-    location: "Confirmed Reward Transfer Email",
-    screenshotUrl: "/images/proofs/payout-email-usd.jpg",
-    screenshotAlt: "PayPal email confirmation showing $5.00 USD reward payout received",
   },
 ];
